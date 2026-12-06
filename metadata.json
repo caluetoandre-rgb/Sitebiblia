@@ -1,0 +1,6 @@
+{
+  "name": "Biblia One: A Palavra de Deus",
+  "description": "Site oficial, Política de Privacidade e Portal de Exclusão de Conta da aplicação Android Biblia One: A Palavra de Deus (com.bibleaone.aoa), desenvolvida por QQ Dev Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
